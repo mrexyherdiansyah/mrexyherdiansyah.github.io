@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Rexy Herdiansyah – Portfolio</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--text:#1a202c;--muted:#5a6578;--accent:#0f6e6e;--accent2:#e8f4f4;--line:#e2e6ec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151c;--card:#182029;--text:#e8edf3;--muted:#9aa7b8;--accent:#4fc3c3;--accent2:#16303a;--line:#26313e}}
+:root[data-theme="dark"]{--bg:#10151c;--card:#182029;--text:#e8edf3;--muted:#9aa7b8;--accent:#4fc3c3;--accent2:#16303a;--line:#26313e}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;margin-right:16px;font-size:14px}
+nav a:hover{color:var(--accent)}
+.tg{display:flex;gap:6px}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:4px 12px;border-radius:999px;cursor:pointer}
+button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+header{padding:64px 0 40px}
+.badge{display:inline-block;background:var(--accent2);color:var(--accent);font-size:13px;padding:4px 12px;border-radius:999px;font-weight:600}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.15;margin:16px 0 8px}
+.role{font-size:19px;color:var(--muted);margin:0 0 20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.cta a{padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+.p{background:var(--accent);color:#fff}
+.s{border:1px solid var(--line);color:var(--text);background:var(--card)}
+section{padding:36px 0}
+h2{font-size:22px;margin:0 0 20px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:14px}
+.card h3{margin:0;font-size:17px}
+.meta{color:var(--muted);font-size:14px;margin:2px 0 10px}
+ul{margin:0;padding-left:20px}li{margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:32px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:26px;color:var(--accent)}
+.stat span{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--accent2);color:var(--accent);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.grid .card{margin:0}
+footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+.contact a{color:var(--accent)}
+body[data-lang="en"] .id,body[data-lang="id"] .en{display:none}
+</style>
+</head>
+<body data-lang="id">
+<nav><div class="wrap">
+<div><a href="#about"><span class="en">About</span><span class="id">Tentang</span></a><a href="#exp"><span class="en">Experience</span><span class="id">Pengalaman</span></a><a href="#skills"><span class="en">Skills</span><span class="id">Keahlian</span></a><a href="#edu"><span class="en">Education</span><span class="id">Pendidikan</span></a><a href="#org"><span class="en">Organization</span><span class="id">Organisasi</span></a><a href="#contact"><span class="en">Contact</span><span class="id">Kontak</span></a></div>
+<div class="tg"><button id="b-en" onclick="setL('en')">EN</button><button id="b-id" class="on" onclick="setL('id')">ID</button></div>
+</div></nav>
+
+<div class="wrap">
+<header>
+<span class="badge">IT Support · Technical Operations</span>
+<h1>Muhammad Rexy Herdiansyah</h1>
+<p class="role"><span class="en">Test Supervisor at International Test Center · IT Support &amp; Community Enthusiast</span><span class="id">Test Supervisor di International Test Center · IT Support &amp; Penggiat Komunitas</span></p>
+<div class="cta"><a class="p" href="mailto:mrexyherdiansyah@gmail.com"><span class="en">Get in touch</span><span class="id">Hubungi saya</span></a><a class="s" href="https://www.linkedin.com/in/muhammadrexyherdiansyah" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="stats">
+<div class="stat"><b>6+</b><span class="en">years as Test Supervisor</span><span class="id">tahun sebagai Test Supervisor</span></div>
+<div class="stat"><b>4</b><span class="en">certifications</span><span class="id">sertifikasi</span></div>
+<div class="stat"><b>B.Tech</b><span class="en">Informatics Engineering</span><span class="id">Teknik Informatika</span></div>
+</div>
+</header>
+
+<section id="about"><h2><span class="en">About</span><span class="id">Tentang</span></h2>
+<div class="card">
+<p class="en">I supervise testing operations at International Test Center, making sure every session runs smoothly on both the technical and operational side. I provide hands-on technical support, coordinate with internal teams, and troubleshoot network and software issues so participants get a seamless testing experience.</p>
+<p class="en" style="margin-bottom:0">I’m driven by technology and problem-solving, and I thrive in roles that combine communication, teamwork and technical skill to bridge gaps in the digital space.</p>
+<p class="id">Saya mengawasi operasional ujian di International Test Center, memastikan setiap sesi berjalan lancar dari sisi teknis maupun operasional. Saya memberikan dukungan teknis langsung, berkoordinasi dengan tim internal, dan menangani masalah jaringan serta perangkat lunak agar peserta mendapat pengalaman ujian yang mulus.</p>
+<p class="id" style="margin-bottom:0">Saya termotivasi oleh teknologi dan pemecahan masalah, dan berkembang di peran yang memadukan komunikasi, kerja sama tim, dan kemampuan teknis untuk menjembatani kolaborasi digital.</p>
+</div></section>
+
+<section id="exp"><h2><span class="en">Experience</span><span class="id">Pengalaman</span></h2>
+<div class="card">
+<h3>Test Supervisor</h3>
+<p class="meta">International Test Center · Jakarta · <span class="en">Oct 2020 – Present</span><span class="id">Okt 2020 – Sekarang</span></p>
+<ul class="en">
+<li>Supervise testing operations and keep all systems running smoothly, technically and operationally.</li>
+<li>Provide on-site technical support for test participants, including device setup and troubleshooting of network and software issues.</li>
+<li>Coordinate with internal teams to maintain service quality and a seamless testing experience.</li>
+</ul>
+<ul class="id">
+<li>Mengawasi operasional ujian dan memastikan seluruh sistem berjalan lancar secara teknis maupun operasional.</li>
+<li>Memberikan dukungan teknis di lokasi bagi peserta ujian, termasuk pengaturan perangkat dan penanganan masalah jaringan maupun perangkat lunak.</li>
+<li>Berkoordinasi dengan tim internal untuk menjaga kualitas layanan dan pengalaman ujian yang mulus.</li>
+</ul>
+</div>
+<div class="card">
+<h3>IT Support</h3>
+<p class="meta">Universitas Ibn Khaldun Bogor · <span class="en">Aug – Oct 2013</span><span class="id">Agu – Okt 2013</span></p>
+<ul class="en">
+<li>Troubleshot and repaired computers in the laboratory.</li>
+<li>Conducted a comprehensive inventory of equipment in the server room.</li>
+<li>Installed LAN network cabling.</li>
+</ul>
+<ul class="id">
+<li>Melakukan troubleshooting dan perbaikan komputer di laboratorium.</li>
+<li>Melakukan inventarisasi menyeluruh terhadap perangkat di ruang server.</li>
+<li>Melakukan instalasi kabel jaringan LAN (cabling).</li>
+</ul>
+</div></section>
+
+<section id="skills"><h2><span class="en">Skills &amp; Certifications</span><span class="id">Keahlian &amp; Sertifikasi</span></h2>
+<div class="chips" style="margin-bottom:20px"><span class="chip">Technical Support</span><span class="chip">Organization</span><span class="chip">Social Media</span><span class="chip">Network &amp; Software Troubleshooting</span><span class="chip">Team Coordination</span></div>
+<div class="grid">
+<div class="card"><h3>IC3 Digital Literacy</h3><p class="meta" style="margin:0">Global Standard 6 · Level 1</p></div>
+<div class="card"><h3>C# for Beginner</h3><p class="meta" style="margin:0">VETA Certificate</p></div>
+<div class="card"><h3>C# Project</h3><p class="meta" style="margin:0"><span class="en">Project certification</span><span class="id">Sertifikasi proyek</span></p></div>
+<div class="card"><h3>Digital Marketing</h3><p class="meta" style="margin:0"><span class="en">Certification</span><span class="id">Sertifikasi</span></p></div>
+</div></section>
+
+<section id="edu"><h2><span class="en">Education</span><span class="id">Pendidikan</span></h2>
+<div class="card"><h3>Universitas Gunadarma</h3><p class="meta" style="margin:0"><span class="en">Bachelor of Technology (B.Tech), Informatics Engineering · 2014 – 2019</span><span class="id">Sarjana Teknik (B.Tech), Teknik Informatika · 2014 – 2019</span></p></div>
+<div class="card"><h3>SMK Wikrama Bogor</h3><p class="meta" style="margin:0"><span class="en">Computer Technical Support · 2011 – 2014</span><span class="id">Teknik Komputer (Dukungan Teknis) · 2011 – 2014</span></p></div>
+</section>
+
+<section id="org"><h2><span class="en">Organization</span><span class="id">Organisasi</span></h2>
+<div class="card">
+<h3>Social &amp; Media Coordinator</h3>
+<p class="meta">Earth Hour Bogor · <span class="en">May 2014 – May 2015</span><span class="id">Mei 2014 – Mei 2015</span></p>
+<ul class="en">
+<li>Planned and managed the social media content timeline.</li>
+<li>Coordinated with the Earth Hour national team and other city chapters.</li>
+<li>Ran environmental awareness campaigns and documented them on Earth Hour Bogor’s Instagram (@EHBogor).</li>
+</ul>
+<ul class="id">
+<li>Menyusun dan mengelola timeline konten media sosial.</li>
+<li>Berkoordinasi dengan Earth Hour pusat dan komunitas Earth Hour di kota lain.</li>
+<li>Melaksanakan kampanye kesadaran lingkungan hidup serta mendokumentasikan dan mempublikasikannya di Instagram Earth Hour Bogor (@EHBogor).</li>
+</ul>
+</div></section>
+
+<section id="contact"><h2><span class="en">Contact</span><span class="id">Kontak</span></h2>
+<div class="card contact">
+<p style="margin:0">West Java, Indonesia<br>
+<a href="mailto:mrexyherdiansyah@gmail.com">mrexyherdiansyah@gmail.com</a><br>
+<a href="tel:+6285155060318">0851-5506-0318</a><br>
+<a href="https://www.linkedin.com/in/muhammadrexyherdiansyah" target="_blank" rel="noopener">linkedin.com/in/muhammadrexyherdiansyah</a></p>
+</div></section>
+</div>
+<footer>© 2026 Muhammad Rexy Herdiansyah</footer>
+
+<script>
+function setL(l){
+document.body.setAttribute('data-lang',l);
+document.documentElement.lang=l;
+document.getElementById('b-en').className=l==='en'?'on':'';
+document.getElementById('b-id').className=l==='id'?'on':'';
+try{localStorage.setItem('lang',l)}catch(e){}
+}
+try{var s=localStorage.getItem('lang');if(s==='id'||s==='en')setL(s)}catch(e){}
+</script>
+</body>
+</html>
